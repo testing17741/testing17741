@@ -71,7 +71,7 @@ Full-Stack Developer and founder of **Esitesz**, a digital agency delivering pro
 | **STM LMS** | Full learning management system — courses, students, progress tracking | React · Supabase · Tailwind | [→ Live](https://stmlms.esitesz.com) |
 | **N8N Portal** | Automation workflow platform | React · JavaScript | [→ Live](https://n8n.esitesz.com) |
 | **VelaScript** | Private encrypted note-sharing system | React · Supabase | [→ Live](https://velascript.esitesz.com) |
-| **Finance-OS** | Personal finance manager — budgets, transactions, analytics | HTML · CSS · JS · PWA | [→ Live](https://testing17741.github.io/Finance-OS/) |
+| **Finance-OS** | Personal finance manager — budgets, transactions, analytics | HTML · CSS · JS · PWA | [→ Live](https://esitesztesting.esitesz.com/) |
 
 ### 🏢 Business & Corporate
 
