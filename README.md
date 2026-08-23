@@ -1,123 +1,133 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Esitesz&fontSize=65&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Future%20Digital%20Agency%20%E2%80%94%20Mumbai%2C%20India&descAlignY=62&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:7C3AED&height=220&section=header&text=Esitesz&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20%7C%20Digital%20Agency%20Owner&descAlignY=64&descSize=18&descColor=8b949e" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+the+Future+of+Digital+Experiences+%F0%9F%9A%80;Full-Stack+Developer+%7C+Digital+Agency+Owner;10%2B+Client+Projects+Shipped;98%25+Client+Retention+%7C+100%25+Satisfaction;Open+to+Freelance+%2B+Full-time+Roles" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1500&color=7C3AED&center=true&vCenter=true&width=750&lines=Full-Stack+Developer+%7C+Agency+Owner;10%2B+Client+Projects+%7C+98%25+Retention;React+%7C+Next.js+%7C+Python+%7C+Supabase;Available+for+Full-time+%26+Freelance+Roles" alt="Typing SVG"/>
+
+<br/><br/>
+
+[![Available for Hire](https://img.shields.io/badge/%F0%9F%9F%A2%20Available%20for%20Hire-Full--time%20%7C%20Freelance-7C3AED?style=for-the-badge&labelColor=0d1117)](https://esitesz.com)
+&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-esitesz.com-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://esitesz.com)
 
 </div>
 
-<br/>
+---
+
+## 🧑‍💼 Professional Summary
+
+> Full-Stack Developer with hands-on experience building and shipping production-grade web applications for real clients across business, SaaS, and fintech domains. Founder of **Esitesz** — a digital agency delivering custom websites with a mobile-first, performance-first approach.
+
+| | | | |
+|---|---|---|---|
+| 🌐 **Agency** | [Esitesz](https://esitesz.com) | 📦 **Projects Shipped** | 10+ |
+| 💼 **Experience** | Client Work + Open Source | 🔁 **Client Retention** | 98% |
+| 📍 **Location** | Mumbai, India | ⚡ **Availability** | Immediate |
+| 🎯 **Roles Targeting** | Full-Stack Dev · Frontend Dev · Freelance | 🕐 **Preference** | Full-time / Contract |
 
 ---
 
-## 🏢 Who We Are
-
-**Esitesz** is a forward-thinking digital agency that combines aesthetic beauty with technical precision — building websites that don't just look good, they **perform**.
-
-<table>
-<tr>
-<td>🌐 <b>Website</b></td><td><a href="https://esitesz.com">esitesz.com</a></td>
-<td>📦 <b>Projects</b></td><td>10+</td>
-</tr>
-<tr>
-<td>🔁 <b>Client Retention</b></td><td>98%</td>
-<td>😊 <b>Satisfaction</b></td><td>100%</td>
-</tr>
-<tr>
-<td>📍 <b>Based In</b></td><td>Mumbai, India</td>
-<td>⚡ <b>Support</b></td><td>24/7</td>
-</tr>
-<tr>
-<td>💼 <b>Open To</b></td><td colspan="3">Freelance · Full-time · Collaboration</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,react,nextjs,tailwind,supabase,vite,git,github&perline=6" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&perline=6" /><br/>
+  <img src="https://skillicons.dev/icons?i=python,tailwind,supabase,vite,git,github&perline=6" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 </p>
 
 ---
 
-## 🚀 Client Projects
+## 🚀 Portfolio — Client & Personal Projects
 
-| # | Project | Category | What We Built |
-|---|---------|----------|---------------|
-| 01 | **[Esitesz Corporate](https://esitesz.com)** | Agency | Modern digital agency portal |
-| 02 | **Chaudhary Plast v1** | Business | Gypsum & interior supplier — classic design |
-| 03 | **Chaudhary Plast v2** | Business | Gypsum & interior supplier — modern redesign |
-| 04 | **Noor Plast** | Business | Material supplier showcase site |
-| 05 | **N8N Portal** | Tech / SaaS | Automation workflow platform |
-| 06 | **STM LMS** | Tech / SaaS | Full learning management system |
-| 07 | **VelaScript** | Tech / SaaS | Private secure note-sharing system |
-| 08 | **JRM Antophill** | Community | Social profile & bio-link integration |
-| 09 | **Hasnain Baqai** | Personal | Bio-link personal page |
-| 10 | **[Finance-OS](https://github.com/testing17741/Finance-OS)** | Open Source | Personal finance manager |
-| 11 | **[hifly-fintech](https://github.com/testing17741/hifly-fintech)** | Open Source | CA firm website |
+> All projects below are live, production-deployed, and built end-to-end.
+
+### 🏢 Business Websites
+
+| Project | Stack | Live |
+|---------|-------|------|
+| **Esitesz Corporate** — Digital agency portal | HTML · CSS · JS · TailwindCSS | [→ esitesz.com](https://esitesz.com) |
+| **Chaudhary Plast v1** — Gypsum & interior supplier (classic) | HTML · CSS · JS | [→ chaudharyplast1.esitesz.com](https://chaudharyplast1.esitesz.com) |
+| **Chaudhary Plast v2** — Gypsum & interior supplier (modern redesign) | React · TailwindCSS | [→ chaudharyplast2.esitesz.com](https://chaudharyplast2.esitesz.com) |
+| **Noor Plast** — Material supplier showcase | HTML · CSS · JS | [→ noorplast.esitesz.com](https://noorplast.esitesz.com) |
+
+### ⚙️ SaaS & Tech Platforms
+
+| Project | Stack | Live |
+|---------|-------|------|
+| **STM LMS** — Full learning management system | React · Supabase · TailwindCSS | [→ stmlms.esitesz.com](https://stmlms.esitesz.com) |
+| **N8N Portal** — Automation workflow platform | React · JS | [→ n8n.esitesz.com](https://n8n.esitesz.com) |
+| **VelaScript** — Private secure note-sharing | React · Supabase | [→ velascript.esitesz.com](https://velascript.esitesz.com) |
+
+### 👤 Personal & Community
+
+| Project | Stack | Live |
+|---------|-------|------|
+| **JRM Antophill** — Social profile & bio-link | React · Supabase · TailwindCSS | [→ jrmantophill.esitesz.com](https://jrmantophill.esitesz.com) |
+| **Hasnain Baqai** — Personal bio-link page | HTML · CSS · JS | [→ hasnainbaqai.esitesz.com](https://hasnainbaqai.esitesz.com) |
+
+### 💻 Open Source (GitHub)
+
+| Project | Description | Repo |
+|---------|-------------|------|
+| **Finance-OS** | Personal finance manager — budgets, transactions, insights | [→ GitHub](https://github.com/testing17741/Finance-OS) |
+| **hifly-fintech** | CA firm website — services, contact, professional layout | [→ GitHub](https://github.com/testing17741/hifly-fintech) |
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=testing17741&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&text_color=c9d1d9&icon_color=7C3AED&bg_color=0d1117&include_all_commits=true&count_private=true&cache_seconds=86400" height="170" alt="GitHub Stats"/>
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=testing17741&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&langs_count=6&cache_seconds=86400" height="170" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=testing17741&show_icons=true&theme=tokyonight&hide_border=true&title_color=7C3AED&icon_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&count_private=true&include_all_commits=true&rank_icon=percentile&cache_seconds=7200" height="175"/>
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=testing17741&layout=compact&theme=tokyonight&hide_border=true&title_color=7C3AED&text_color=c9d1d9&bg_color=0d1117&langs_count=6&cache_seconds=7200" height="175"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=testing17741&theme=tokyonight-duo&hide_border=true&background=0d1117&ring=7C3AED&fire=58A6FF&currStreakLabel=7C3AED&sideLabels=8b949e&dates=8b949e&stroke=0d1117&currStreakNum=ffffff&sideNums=c9d1d9" width="65%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=testing17741&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8&margin-h=8"/>
 </p>
 
 ---
 
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=testing17741&theme=github-dark-blue&hide_border=true&stroke=0d1117&ring=7C3AED&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=c9d1d9&dates=8b949e&background=0d1117&currStreakNum=ffffff&sideNums=c9d1d9" width="65%" alt="GitHub Streak"/>
-</p>
-
----
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=testing17741&theme=algolia&no-frame=true&no-bg=true&column=6&margin-w=6&margin-h=6" alt="GitHub Trophies"/>
-</p>
-
----
-
-## 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=testing17741&bg_color=0d1117&color=58A6FF&line=7C3AED&point=ffffff&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph"/>
-</p>
-
----
-
-## 💼 Let's Work Together
+## 📬 Hire Me / Let's Build Together
 
 <p align="center">
   <a href="https://esitesz.com">
-    <img src="https://img.shields.io/badge/🌐_Hire_Us-esitesz.com-58A6FF?style=for-the-badge&labelColor=0d1117"/>
+    <img src="https://img.shields.io/badge/💼_Hire_via_Portfolio-Contact_Now-7C3AED?style=for-the-badge&labelColor=0d1117" height="36"/>
   </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Freelance-Open-58A6FF?style=for-the-badge&logo=freelancer&logoColor=white&labelColor=0d1117"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Full--time-Open-7C3AED?style=for-the-badge&logoColor=white&labelColor=0d1117"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Collab-Welcome-00b894?style=for-the-badge&logoColor=white&labelColor=0d1117"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Roles-Full--Stack_Developer-58A6FF?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Roles-Frontend_Developer-58A6FF?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Type-Full--time-7C3AED?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Type-Contract-7C3AED?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Type-Freelance-00b894?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Availability-Immediate-00b894?style=flat-square&labelColor=0d1117"/>
 </p>
 
 ---
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=testing17741&label=Profile+Views&color=58A6FF&style=flat-square&labelColor=0d1117" alt="Profile Views"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:58A6FF&height=130&section=footer&fontColor=ffffff&fontSize=14&text=Open%20to%20opportunities%20%E2%80%94%20Let%27s%20build%20something%20great&fontAlignY=65&descSize=12" width="100%"/>
 
 </div>
