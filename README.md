@@ -122,6 +122,8 @@ I'm actively looking for opportunities — full-time roles, contract work, and f
 
 <br/><br/>
 
+![Profile Views](https://komarev.com/ghpvc/?username=testing17741&label=Profile%20Views&color=blue&style=flat)
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0d1117&height=130&section=footer&text=Open%20to%20opportunities%20—%20Let's%20build%20something%20great&fontColor=a78bfa&fontSize=14&fontAlignY=65" width="100%"/>
 
 </div>
